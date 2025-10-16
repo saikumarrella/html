@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+    font-family: system-ui, sans-serif;
+    padding: 20px;
+    background-color: #fdfdfd;
+}
+
+.gallery-container {
+    /* --- Flexbox Setup --- */
+    display: flex;
+    flex-wrap: wrap; /* This is essential for align-content to work */
+
+    /* --- Container Sizing (to create extra space to manage) --- */
+    width: 650px;
+    height: 400px;
+    
+    /* --- Visual Styles --- */
+    background-color: #e9e9e9;
+    border: 3px solid #d0d0d0;
+    border-radius: 8px;
+
+
+    /* ================================================================
+    ⬇️ TRY CHANGING THESE 3 PROPERTIES TO SEE HOW THEY WORK ⬇️
+    ================================================================
+    */
+
+    /** * 1. justify-content: Manages HORIZONTAL spacing of items on each line.
+     * Options: flex-start, flex-end, center, space-between, space-around, space-evenly
+     */
+    /* justify-content: space-evenly; */
+
+    /** * 2. align-items: Manages VERTICAL alignment of items WITHIN a single line.
+     * Options: stretch, flex-start, flex-end, center, baseline
+     */
+    /* align-items: center; */
+
+    /** * 3. align-content: Manages VERTICAL spacing BETWEEN multiple lines.
+     * This ONLY works when you have wrapped items and extra vertical space.
+     * Options: flex-start, flex-end, center, space-between, space-around, stretch
+     */
+    align-content: center;
+}
+
+.photo {
+    /* Sizing & Spacing */
+    width: 150px;
+    height: 150px;
+    margin: 5px; /* Adds a small gap between photos */
+    
+    /* Visual Styles */
+    background-color: #007bff;
+    color: white;
+    border-radius: 4px;
+
+    /* These are used to center the number inside the photo box */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+    </style>
+</head>
+<body>
+     <h1>Flexbox Gallery Example</h1>
+
+    <div class="gallery-container">
+      <div class="photo">1</div>
+      <div class="photo">2</div>
+      <div class="photo">3</div>
+      <div class="photo">4</div>
+      <div class="photo">5</div>
+      <div class="photo">6</div>
+    </div>
+
+    
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Effect</title>
+  <style>
+    body {
+      perspective: 200px; /* 👈 smaller value = stronger 3D */
+    }
+
+    #sai {
+      width: 200px;
+      height: 200px;
+      background-color: blue;
+      margin: 100px;
+      transition: transform 2s;
+    }
+
+    #sai:hover {
+      transform: translate3d(200px, 160px, 150px) rotateY(45deg) ;
+    }
+
+
+    #kumar {
+      width: 200px;
+      height: 200px;
+      background-color: rgb(229, 145, 27);
+      margin: 100px;
+    }
+  </style>
+</head>
+<body>
+  <div id="sai"></div>
+  <div id="kumar"></div>
+</body>
+</html>
+

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .child1,.child5{
+             background-color: aqua;
+             display: flex;
+             justify-content: center;
+             align-items: center;
+             border:solid;
+        }
+        .child3{
+            background-color: rgba(128, 128, 128, 0.453);
+             display: flex;
+             justify-content: center;
+             align-items: center;
+             border:solid;
+        }
+        .child2,.child4{
+            background-color: rgba(33, 189, 189, 0.61);
+            display: flex;
+             justify-content: center;
+             align-items: center;
+             border:solid;
+        }
+        .parent{
+            width: 400px;
+            height: 400px;
+            margin: 200px;
+            font-size: 20px;
+            display: grid;
+            grid-template-columns:20% 60% 20%;
+            grid-template-rows: 20% 60% 20%;
+        }
+        @keyframes sai{
+            from{
+                width:600px;
+                border:solid 10px red;
+            }
+            to{
+                height:600px;
+                border:solid 10px greenyellow;
+            }
+            
+        }
+        .parent:hover{
+            animation-name:sai;
+            animation-duration: 3s;
+            animation-iteration-count:3;
+            animation-delay:2s;
+            /* transform: translateX(1000px); */
+        }
+        .child1{
+            grid-column: 1/span 3;  
+        }
+        .child5{
+            grid-column:1/span 3 ;
+        }
+        #sa{
+            font-size: 50px;
+            position: absolute;
+            top: 95px;
+            left: 300px;
+
+            /* padding:100px; */
+        }
+    </style>
+</head>
+<body>
+    <h1 id="sa"> grid model</h1>
+    <div class="parent">
+        <div class="child1">top</div>
+        <div class="child2">left</div>
+        <div class="child3">center</div>
+        <div class="child4">right</div>
+        <div class="child5">bottom</div>
+    </div>
+</body>
+</html>
